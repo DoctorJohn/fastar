@@ -25,7 +25,7 @@ jobs:
 
       - name: Lint
         run: |
-          uv run ruff check tests
-          uv run ruff format --diff tests
+          uv run ruff check .
+          uv run ruff format --diff .
           uv run mypy tests
           cargo fmt --check
